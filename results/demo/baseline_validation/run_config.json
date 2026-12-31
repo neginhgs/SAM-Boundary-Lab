@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "validation_images": 100,
+  "test_images": 400,
+  "max_instances_per_image": 3,
+  "min_mask_area": 16,
+  "grabcut_iterations": 5,
+  "base_box_padding": 0.05,
+  "crop_padding": 0.25,
+  "boundary_tolerance_fraction": 0.005,
+  "checkpoint": "weights/sam_vit_b_01ec64.pth",
+  "model_type": "vit_b",
+  "device": "auto",
+  "crop_paddings": [
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "box_noise_levels": [
+    0.0,
+    0.05,
+    0.1,
+    0.2
+  ],
+  "failure_iou_threshold": 0.7,
+  "max_eval_images": 10,
+  "split": "validation",
+  "max_images": 10,
+  "baseline_only": true,
+  "model_device": "cpu"
+}

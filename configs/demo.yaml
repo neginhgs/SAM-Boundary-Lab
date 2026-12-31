@@ -1,0 +1,2 @@
+# Inherits default; only the evaluated image counts and output location change.
+max_eval_images: 10

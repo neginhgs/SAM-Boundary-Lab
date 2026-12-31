@@ -1,0 +1,4295 @@
+{
+  "seed": 42,
+  "splits": {
+    "validation": [
+      {
+        "image_id": 8844,
+        "file_name": "000000008844.jpg",
+        "annotation_ids": [
+          1042520,
+          1041585,
+          1042043
+        ]
+      },
+      {
+        "image_id": 69356,
+        "file_name": "000000069356.jpg",
+        "annotation_ids": [
+          1734188,
+          1730988,
+          1549146
+        ]
+      },
+      {
+        "image_id": 263299,
+        "file_name": "000000263299.jpg",
+        "annotation_ids": [
+          174305
+        ]
+      },
+      {
+        "image_id": 464144,
+        "file_name": "000000464144.jpg",
+        "annotation_ids": [
+          606293,
+          430925
+        ]
+      },
+      {
+        "image_id": 400082,
+        "file_name": "000000400082.jpg",
+        "annotation_ids": [
+          669717,
+          1143266,
+          1067903
+        ]
+      },
+      {
+        "image_id": 245915,
+        "file_name": "000000245915.jpg",
+        "annotation_ids": [
+          1411174,
+          1409619,
+          1410880
+        ]
+      },
+      {
+        "image_id": 206411,
+        "file_name": "000000206411.jpg",
+        "annotation_ids": [
+          1096636,
+          530330
+        ]
+      },
+      {
+        "image_id": 478474,
+        "file_name": "000000478474.jpg",
+        "annotation_ids": [
+          399256,
+          1351189,
+          2043328
+        ]
+      },
+      {
+        "image_id": 79034,
+        "file_name": "000000079034.jpg",
+        "annotation_ids": [
+          1346522,
+          417250,
+          1191055
+        ]
+      },
+      {
+        "image_id": 410612,
+        "file_name": "000000410612.jpg",
+        "annotation_ids": [
+          176246
+        ]
+      },
+      {
+        "image_id": 89880,
+        "file_name": "000000089880.jpg",
+        "annotation_ids": [
+          6105,
+          6127
+        ]
+      },
+      {
+        "image_id": 485802,
+        "file_name": "000000485802.jpg",
+        "annotation_ids": [
+          247103
+        ]
+      },
+      {
+        "image_id": 493799,
+        "file_name": "000000493799.jpg",
+        "annotation_ids": [
+          1063055,
+          392308,
+          1064845
+        ]
+      },
+      {
+        "image_id": 189451,
+        "file_name": "000000189451.jpg",
+        "annotation_ids": [
+          1084646,
+          699881
+        ]
+      },
+      {
+        "image_id": 577182,
+        "file_name": "000000577182.jpg",
+        "annotation_ids": [
+          579468,
+          574592,
+          36937
+        ]
+      },
+      {
+        "image_id": 195754,
+        "file_name": "000000195754.jpg",
+        "annotation_ids": [
+          1947978,
+          1585711,
+          33534
+        ]
+      },
+      {
+        "image_id": 404839,
+        "file_name": "000000404839.jpg",
+        "annotation_ids": [
+          505742,
+          1972984,
+          2176971
+        ]
+      },
+      {
+        "image_id": 118209,
+        "file_name": "000000118209.jpg",
+        "annotation_ids": [
+          57346,
+          57011
+        ]
+      },
+      {
+        "image_id": 52891,
+        "file_name": "000000052891.jpg",
+        "annotation_ids": [
+          1234957,
+          13820,
+          601915
+        ]
+      },
+      {
+        "image_id": 376093,
+        "file_name": "000000376093.jpg",
+        "annotation_ids": [
+          1887041,
+          1744490,
+          1887255
+        ]
+      },
+      {
+        "image_id": 433134,
+        "file_name": "000000433134.jpg",
+        "annotation_ids": [
+          1816255
+        ]
+      },
+      {
+        "image_id": 57597,
+        "file_name": "000000057597.jpg",
+        "annotation_ids": [
+          2229950,
+          1416044,
+          1418151
+        ]
+      },
+      {
+        "image_id": 395180,
+        "file_name": "000000395180.jpg",
+        "annotation_ids": [
+          176535,
+          2152625,
+          129985
+        ]
+      },
+      {
+        "image_id": 251572,
+        "file_name": "000000251572.jpg",
+        "annotation_ids": [
+          2187,
+          112469,
+          1706896
+        ]
+      },
+      {
+        "image_id": 102411,
+        "file_name": "000000102411.jpg",
+        "annotation_ids": [
+          1751399,
+          1729544,
+          235905
+        ]
+      },
+      {
+        "image_id": 492758,
+        "file_name": "000000492758.jpg",
+        "annotation_ids": [
+          1955768,
+          2159753,
+          1151191
+        ]
+      },
+      {
+        "image_id": 562059,
+        "file_name": "000000562059.jpg",
+        "annotation_ids": [
+          1047397,
+          702706,
+          1047510
+        ]
+      },
+      {
+        "image_id": 177893,
+        "file_name": "000000177893.jpg",
+        "annotation_ids": [
+          365824,
+          344510,
+          345533
+        ]
+      },
+      {
+        "image_id": 78843,
+        "file_name": "000000078843.jpg",
+        "annotation_ids": [
+          489393,
+          1442852,
+          456785
+        ]
+      },
+      {
+        "image_id": 428111,
+        "file_name": "000000428111.jpg",
+        "annotation_ids": [
+          1724945,
+          2013829,
+          2071404
+        ]
+      },
+      {
+        "image_id": 80666,
+        "file_name": "000000080666.jpg",
+        "annotation_ids": [
+          574314,
+          48534
+        ]
+      },
+      {
+        "image_id": 51961,
+        "file_name": "000000051961.jpg",
+        "annotation_ids": [
+          418336
+        ]
+      },
+      {
+        "image_id": 322895,
+        "file_name": "000000322895.jpg",
+        "annotation_ids": [
+          1603987,
+          34252,
+          376895
+        ]
+      },
+      {
+        "image_id": 338901,
+        "file_name": "000000338901.jpg",
+        "annotation_ids": [
+          14356,
+          116592,
+          1113170
+        ]
+      },
+      {
+        "image_id": 343496,
+        "file_name": "000000343496.jpg",
+        "annotation_ids": [
+          430355,
+          416765,
+          2038750
+        ]
+      },
+      {
+        "image_id": 154947,
+        "file_name": "000000154947.jpg",
+        "annotation_ids": [
+          63270
+        ]
+      },
+      {
+        "image_id": 213445,
+        "file_name": "000000213445.jpg",
+        "annotation_ids": [
+          1950696,
+          1653228,
+          1658660
+        ]
+      },
+      {
+        "image_id": 283070,
+        "file_name": "000000283070.jpg",
+        "annotation_ids": [
+          1558627,
+          1558049,
+          1557320
+        ]
+      },
+      {
+        "image_id": 134886,
+        "file_name": "000000134886.jpg",
+        "annotation_ids": [
+          1679095,
+          2016178,
+          1218170
+        ]
+      },
+      {
+        "image_id": 106881,
+        "file_name": "000000106881.jpg",
+        "annotation_ids": [
+          36910
+        ]
+      },
+      {
+        "image_id": 222118,
+        "file_name": "000000222118.jpg",
+        "annotation_ids": [
+          327010,
+          1176654,
+          438099
+        ]
+      },
+      {
+        "image_id": 493613,
+        "file_name": "000000493613.jpg",
+        "annotation_ids": [
+          640663
+        ]
+      },
+      {
+        "image_id": 129945,
+        "file_name": "000000129945.jpg",
+        "annotation_ids": [
+          462535,
+          629651,
+          634044
+        ]
+      },
+      {
+        "image_id": 500663,
+        "file_name": "000000500663.jpg",
+        "annotation_ids": [
+          2069511,
+          72459,
+          72296
+        ]
+      },
+      {
+        "image_id": 426372,
+        "file_name": "000000426372.jpg",
+        "annotation_ids": [
+          150837,
+          135179,
+          394674
+        ]
+      },
+      {
+        "image_id": 404534,
+        "file_name": "000000404534.jpg",
+        "annotation_ids": [
+          1352089
+        ]
+      },
+      {
+        "image_id": 274411,
+        "file_name": "000000274411.jpg",
+        "annotation_ids": [
+          353538,
+          657949,
+          1715440
+        ]
+      },
+      {
+        "image_id": 197388,
+        "file_name": "000000197388.jpg",
+        "annotation_ids": [
+          533949,
+          467657,
+          2200532
+        ]
+      },
+      {
+        "image_id": 364636,
+        "file_name": "000000364636.jpg",
+        "annotation_ids": [
+          9000,
+          1392699
+        ]
+      },
+      {
+        "image_id": 198928,
+        "file_name": "000000198928.jpg",
+        "annotation_ids": [
+          1794484,
+          138535,
+          242648
+        ]
+      },
+      {
+        "image_id": 39670,
+        "file_name": "000000039670.jpg",
+        "annotation_ids": [
+          173283
+        ]
+      },
+      {
+        "image_id": 92053,
+        "file_name": "000000092053.jpg",
+        "annotation_ids": [
+          1903018,
+          687566,
+          1622715
+        ]
+      },
+      {
+        "image_id": 309173,
+        "file_name": "000000309173.jpg",
+        "annotation_ids": [
+          2004659,
+          269831
+        ]
+      },
+      {
+        "image_id": 473869,
+        "file_name": "000000473869.jpg",
+        "annotation_ids": [
+          715735,
+          1870594,
+          1529282
+        ]
+      },
+      {
+        "image_id": 380706,
+        "file_name": "000000380706.jpg",
+        "annotation_ids": [
+          2172633,
+          196740,
+          197529
+        ]
+      },
+      {
+        "image_id": 302536,
+        "file_name": "000000302536.jpg",
+        "annotation_ids": [
+          1855133,
+          1853701,
+          2005075
+        ]
+      },
+      {
+        "image_id": 184384,
+        "file_name": "000000184384.jpg",
+        "annotation_ids": [
+          680654,
+          1681121,
+          419586
+        ]
+      },
+      {
+        "image_id": 126137,
+        "file_name": "000000126137.jpg",
+        "annotation_ids": [
+          1747047,
+          1317460,
+          659760
+        ]
+      },
+      {
+        "image_id": 325114,
+        "file_name": "000000325114.jpg",
+        "annotation_ids": [
+          1093949
+        ]
+      },
+      {
+        "image_id": 369442,
+        "file_name": "000000369442.jpg",
+        "annotation_ids": [
+          1406836,
+          262956,
+          1234743
+        ]
+      },
+      {
+        "image_id": 403584,
+        "file_name": "000000403584.jpg",
+        "annotation_ids": [
+          1698323,
+          647430,
+          2025666
+        ]
+      },
+      {
+        "image_id": 133969,
+        "file_name": "000000133969.jpg",
+        "annotation_ids": [
+          1323243,
+          1258948,
+          2061202
+        ]
+      },
+      {
+        "image_id": 98018,
+        "file_name": "000000098018.jpg",
+        "annotation_ids": [
+          1993128,
+          714316,
+          701718
+        ]
+      },
+      {
+        "image_id": 475191,
+        "file_name": "000000475191.jpg",
+        "annotation_ids": [
+          442873,
+          1864203
+        ]
+      },
+      {
+        "image_id": 197658,
+        "file_name": "000000197658.jpg",
+        "annotation_ids": [
+          1706948,
+          634090
+        ]
+      },
+      {
+        "image_id": 60899,
+        "file_name": "000000060899.jpg",
+        "annotation_ids": [
+          1937902,
+          383145,
+          1944445
+        ]
+      },
+      {
+        "image_id": 474881,
+        "file_name": "000000474881.jpg",
+        "annotation_ids": [
+          63817,
+          1818177,
+          66777
+        ]
+      },
+      {
+        "image_id": 172571,
+        "file_name": "000000172571.jpg",
+        "annotation_ids": [
+          453697,
+          666777,
+          1923591
+        ]
+      },
+      {
+        "image_id": 459396,
+        "file_name": "000000459396.jpg",
+        "annotation_ids": [
+          74868,
+          72845,
+          74429
+        ]
+      },
+      {
+        "image_id": 12667,
+        "file_name": "000000012667.jpg",
+        "annotation_ids": [
+          1043443
+        ]
+      },
+      {
+        "image_id": 333069,
+        "file_name": "000000333069.jpg",
+        "annotation_ids": [
+          599888,
+          599488
+        ]
+      },
+      {
+        "image_id": 507473,
+        "file_name": "000000507473.jpg",
+        "annotation_ids": [
+          516984,
+          1635757,
+          342914
+        ]
+      },
+      {
+        "image_id": 42628,
+        "file_name": "000000042628.jpg",
+        "annotation_ids": [
+          544087,
+          537735,
+          615570
+        ]
+      },
+      {
+        "image_id": 492282,
+        "file_name": "000000492282.jpg",
+        "annotation_ids": [
+          60675,
+          213588,
+          214784
+        ]
+      },
+      {
+        "image_id": 463849,
+        "file_name": "000000463849.jpg",
+        "annotation_ids": [
+          1376616,
+          1349077,
+          2170845
+        ]
+      },
+      {
+        "image_id": 286849,
+        "file_name": "000000286849.jpg",
+        "annotation_ids": [
+          598834,
+          599063,
+          597452
+        ]
+      },
+      {
+        "image_id": 89078,
+        "file_name": "000000089078.jpg",
+        "annotation_ids": [
+          425691,
+          618223
+        ]
+      },
+      {
+        "image_id": 572303,
+        "file_name": "000000572303.jpg",
+        "annotation_ids": [
+          1771138,
+          249061
+        ]
+      },
+      {
+        "image_id": 357941,
+        "file_name": "000000357941.jpg",
+        "annotation_ids": [
+          1976910,
+          36075,
+          46861
+        ]
+      },
+      {
+        "image_id": 194875,
+        "file_name": "000000194875.jpg",
+        "annotation_ids": [
+          1581203,
+          1789796,
+          2100796
+        ]
+      },
+      {
+        "image_id": 120420,
+        "file_name": "000000120420.jpg",
+        "annotation_ids": [
+          1399880,
+          536375,
+          1736708
+        ]
+      },
+      {
+        "image_id": 164885,
+        "file_name": "000000164885.jpg",
+        "annotation_ids": [
+          1207441,
+          1222207,
+          470882
+        ]
+      },
+      {
+        "image_id": 378453,
+        "file_name": "000000378453.jpg",
+        "annotation_ids": [
+          1412887,
+          2070567,
+          1413455
+        ]
+      },
+      {
+        "image_id": 398438,
+        "file_name": "000000398438.jpg",
+        "annotation_ids": [
+          481161,
+          1085955,
+          696258
+        ]
+      },
+      {
+        "image_id": 505565,
+        "file_name": "000000505565.jpg",
+        "annotation_ids": [
+          271915,
+          38579,
+          273178
+        ]
+      },
+      {
+        "image_id": 125936,
+        "file_name": "000000125936.jpg",
+        "annotation_ids": [
+          1233250,
+          96528,
+          1050146
+        ]
+      },
+      {
+        "image_id": 137294,
+        "file_name": "000000137294.jpg",
+        "annotation_ids": [
+          566356,
+          555137,
+          1125008
+        ]
+      },
+      {
+        "image_id": 132329,
+        "file_name": "000000132329.jpg",
+        "annotation_ids": [
+          87987,
+          96066,
+          78703
+        ]
+      },
+      {
+        "image_id": 441553,
+        "file_name": "000000441553.jpg",
+        "annotation_ids": [
+          1231292,
+          1724256,
+          1332239
+        ]
+      },
+      {
+        "image_id": 179642,
+        "file_name": "000000179642.jpg",
+        "annotation_ids": [
+          1747697,
+          1688523,
+          1487316
+        ]
+      },
+      {
+        "image_id": 489924,
+        "file_name": "000000489924.jpg",
+        "annotation_ids": [
+          639066,
+          464484
+        ]
+      },
+      {
+        "image_id": 465585,
+        "file_name": "000000465585.jpg",
+        "annotation_ids": [
+          1919463,
+          1065853,
+          1059968
+        ]
+      },
+      {
+        "image_id": 334719,
+        "file_name": "000000334719.jpg",
+        "annotation_ids": [
+          1189326,
+          530270,
+          547932
+        ]
+      },
+      {
+        "image_id": 371529,
+        "file_name": "000000371529.jpg",
+        "annotation_ids": [
+          1623504,
+          1955477,
+          2161893
+        ]
+      },
+      {
+        "image_id": 250758,
+        "file_name": "000000250758.jpg",
+        "annotation_ids": [
+          591147,
+          594042
+        ]
+      },
+      {
+        "image_id": 310862,
+        "file_name": "000000310862.jpg",
+        "annotation_ids": [
+          468966,
+          294785,
+          2227130
+        ]
+      },
+      {
+        "image_id": 19786,
+        "file_name": "000000019786.jpg",
+        "annotation_ids": [
+          111323,
+          2136418,
+          2135614
+        ]
+      },
+      {
+        "image_id": 552612,
+        "file_name": "000000552612.jpg",
+        "annotation_ids": [
+          69366,
+          66433,
+          69640
+        ]
+      },
+      {
+        "image_id": 181969,
+        "file_name": "000000181969.jpg",
+        "annotation_ids": [
+          10195,
+          112790
+        ]
+      },
+      {
+        "image_id": 243034,
+        "file_name": "000000243034.jpg",
+        "annotation_ids": [
+          1704134,
+          1731546,
+          1689572
+        ]
+      }
+    ],
+    "test": [
+      {
+        "image_id": 455267,
+        "file_name": "000000455267.jpg",
+        "annotation_ids": [
+          1564877,
+          1060774,
+          1056539
+        ]
+      },
+      {
+        "image_id": 349837,
+        "file_name": "000000349837.jpg",
+        "annotation_ids": [
+          330925,
+          333685,
+          332788
+        ]
+      },
+      {
+        "image_id": 507015,
+        "file_name": "000000507015.jpg",
+        "annotation_ids": [
+          503329,
+          461717,
+          507561
+        ]
+      },
+      {
+        "image_id": 253002,
+        "file_name": "000000253002.jpg",
+        "annotation_ids": [
+          166794
+        ]
+      },
+      {
+        "image_id": 297084,
+        "file_name": "000000297084.jpg",
+        "annotation_ids": [
+          1902825,
+          93540,
+          2182928
+        ]
+      },
+      {
+        "image_id": 139077,
+        "file_name": "000000139077.jpg",
+        "annotation_ids": [
+          1649608,
+          1970897,
+          34191
+        ]
+      },
+      {
+        "image_id": 885,
+        "file_name": "000000000885.jpg",
+        "annotation_ids": [
+          2154963,
+          542506,
+          1688307
+        ]
+      },
+      {
+        "image_id": 430056,
+        "file_name": "000000430056.jpg",
+        "annotation_ids": [
+          2187216,
+          1117016,
+          313706
+        ]
+      },
+      {
+        "image_id": 133778,
+        "file_name": "000000133778.jpg",
+        "annotation_ids": [
+          75669,
+          75473
+        ]
+      },
+      {
+        "image_id": 131938,
+        "file_name": "000000131938.jpg",
+        "annotation_ids": [
+          50735,
+          293485
+        ]
+      },
+      {
+        "image_id": 374052,
+        "file_name": "000000374052.jpg",
+        "annotation_ids": [
+          43229,
+          2017455,
+          227778
+        ]
+      },
+      {
+        "image_id": 134112,
+        "file_name": "000000134112.jpg",
+        "annotation_ids": [
+          3730,
+          316544,
+          1097652
+        ]
+      },
+      {
+        "image_id": 68093,
+        "file_name": "000000068093.jpg",
+        "annotation_ids": [
+          215913,
+          153661,
+          218394
+        ]
+      },
+      {
+        "image_id": 308193,
+        "file_name": "000000308193.jpg",
+        "annotation_ids": [
+          334391
+        ]
+      },
+      {
+        "image_id": 304396,
+        "file_name": "000000304396.jpg",
+        "annotation_ids": [
+          335489,
+          341013
+        ]
+      },
+      {
+        "image_id": 13546,
+        "file_name": "000000013546.jpg",
+        "annotation_ids": [
+          2062913,
+          1474947,
+          1395158
+        ]
+      },
+      {
+        "image_id": 60052,
+        "file_name": "000000060052.jpg",
+        "annotation_ids": [
+          427651,
+          282071
+        ]
+      },
+      {
+        "image_id": 162415,
+        "file_name": "000000162415.jpg",
+        "annotation_ids": [
+          447694,
+          633486
+        ]
+      },
+      {
+        "image_id": 569700,
+        "file_name": "000000569700.jpg",
+        "annotation_ids": [
+          1152933,
+          1609432
+        ]
+      },
+      {
+        "image_id": 500257,
+        "file_name": "000000500257.jpg",
+        "annotation_ids": [
+          1416660,
+          469141,
+          1447218
+        ]
+      },
+      {
+        "image_id": 121506,
+        "file_name": "000000121506.jpg",
+        "annotation_ids": [
+          2120806,
+          1582843,
+          577091
+        ]
+      },
+      {
+        "image_id": 129756,
+        "file_name": "000000129756.jpg",
+        "annotation_ids": [
+          193845,
+          61443,
+          4641
+        ]
+      },
+      {
+        "image_id": 87875,
+        "file_name": "000000087875.jpg",
+        "annotation_ids": [
+          417564
+        ]
+      },
+      {
+        "image_id": 51712,
+        "file_name": "000000051712.jpg",
+        "annotation_ids": [
+          2199390,
+          447753
+        ]
+      },
+      {
+        "image_id": 515025,
+        "file_name": "000000515025.jpg",
+        "annotation_ids": [
+          2043383,
+          121244,
+          1373917
+        ]
+      },
+      {
+        "image_id": 361147,
+        "file_name": "000000361147.jpg",
+        "annotation_ids": [
+          2156920,
+          1293571,
+          1940590
+        ]
+      },
+      {
+        "image_id": 369503,
+        "file_name": "000000369503.jpg",
+        "annotation_ids": [
+          457894,
+          1134695
+        ]
+      },
+      {
+        "image_id": 114049,
+        "file_name": "000000114049.jpg",
+        "annotation_ids": [
+          1167514,
+          519858,
+          1588431
+        ]
+      },
+      {
+        "image_id": 471893,
+        "file_name": "000000471893.jpg",
+        "annotation_ids": [
+          1598544,
+          1648372,
+          2192577
+        ]
+      },
+      {
+        "image_id": 351096,
+        "file_name": "000000351096.jpg",
+        "annotation_ids": [
+          1157814,
+          2158465
+        ]
+      },
+      {
+        "image_id": 439715,
+        "file_name": "000000439715.jpg",
+        "annotation_ids": [
+          234611,
+          1248339,
+          55338
+        ]
+      },
+      {
+        "image_id": 441247,
+        "file_name": "000000441247.jpg",
+        "annotation_ids": [
+          1558339,
+          1949954,
+          320321
+        ]
+      },
+      {
+        "image_id": 5001,
+        "file_name": "000000005001.jpg",
+        "annotation_ids": [
+          1220394,
+          1158531,
+          1259834
+        ]
+      },
+      {
+        "image_id": 535608,
+        "file_name": "000000535608.jpg",
+        "annotation_ids": [
+          1838081,
+          439760,
+          2211803
+        ]
+      },
+      {
+        "image_id": 514508,
+        "file_name": "000000514508.jpg",
+        "annotation_ids": [
+          237693,
+          33679,
+          230932
+        ]
+      },
+      {
+        "image_id": 186624,
+        "file_name": "000000186624.jpg",
+        "annotation_ids": [
+          1366785,
+          175095,
+          2175436
+        ]
+      },
+      {
+        "image_id": 172946,
+        "file_name": "000000172946.jpg",
+        "annotation_ids": [
+          1310629,
+          1693932,
+          1319611
+        ]
+      },
+      {
+        "image_id": 214703,
+        "file_name": "000000214703.jpg",
+        "annotation_ids": [
+          649092,
+          476894,
+          442952
+        ]
+      },
+      {
+        "image_id": 43816,
+        "file_name": "000000043816.jpg",
+        "annotation_ids": [
+          634599,
+          446087,
+          492667
+        ]
+      },
+      {
+        "image_id": 237118,
+        "file_name": "000000237118.jpg",
+        "annotation_ids": [
+          479439,
+          1432390,
+          1647432
+        ]
+      },
+      {
+        "image_id": 293245,
+        "file_name": "000000293245.jpg",
+        "annotation_ids": [
+          1954812,
+          1956337,
+          1956308
+        ]
+      },
+      {
+        "image_id": 284296,
+        "file_name": "000000284296.jpg",
+        "annotation_ids": [
+          601011,
+          600375,
+          594701
+        ]
+      },
+      {
+        "image_id": 320696,
+        "file_name": "000000320696.jpg",
+        "annotation_ids": [
+          424714,
+          653590
+        ]
+      },
+      {
+        "image_id": 276707,
+        "file_name": "000000276707.jpg",
+        "annotation_ids": [
+          569516,
+          2165029,
+          570674
+        ]
+      },
+      {
+        "image_id": 368294,
+        "file_name": "000000368294.jpg",
+        "annotation_ids": [
+          429137,
+          1672238
+        ]
+      },
+      {
+        "image_id": 256518,
+        "file_name": "000000256518.jpg",
+        "annotation_ids": [
+          701843,
+          2218243,
+          1555182
+        ]
+      },
+      {
+        "image_id": 358923,
+        "file_name": "000000358923.jpg",
+        "annotation_ids": [
+          327200,
+          279706,
+          1689689
+        ]
+      },
+      {
+        "image_id": 340451,
+        "file_name": "000000340451.jpg",
+        "annotation_ids": [
+          572044,
+          2164049
+        ]
+      },
+      {
+        "image_id": 514979,
+        "file_name": "000000514979.jpg",
+        "annotation_ids": [
+          582733,
+          580258
+        ]
+      },
+      {
+        "image_id": 267169,
+        "file_name": "000000267169.jpg",
+        "annotation_ids": [
+          1205266,
+          483929,
+          585718
+        ]
+      },
+      {
+        "image_id": 156924,
+        "file_name": "000000156924.jpg",
+        "annotation_ids": [
+          1633938,
+          1740785,
+          1112832
+        ]
+      },
+      {
+        "image_id": 531495,
+        "file_name": "000000531495.jpg",
+        "annotation_ids": [
+          1375186,
+          176320,
+          180977
+        ]
+      },
+      {
+        "image_id": 130566,
+        "file_name": "000000130566.jpg",
+        "annotation_ids": [
+          172896
+        ]
+      },
+      {
+        "image_id": 93261,
+        "file_name": "000000093261.jpg",
+        "annotation_ids": [
+          538558,
+          625889,
+          1721168
+        ]
+      },
+      {
+        "image_id": 507042,
+        "file_name": "000000507042.jpg",
+        "annotation_ids": [
+          1413781,
+          598547,
+          598054
+        ]
+      },
+      {
+        "image_id": 299720,
+        "file_name": "000000299720.jpg",
+        "annotation_ids": [
+          594877
+        ]
+      },
+      {
+        "image_id": 533206,
+        "file_name": "000000533206.jpg",
+        "annotation_ids": [
+          713008,
+          666889,
+          2216544
+        ]
+      },
+      {
+        "image_id": 243075,
+        "file_name": "000000243075.jpg",
+        "annotation_ids": [
+          586290
+        ]
+      },
+      {
+        "image_id": 225670,
+        "file_name": "000000225670.jpg",
+        "annotation_ids": [
+          2210480,
+          2210502,
+          2210520
+        ]
+      },
+      {
+        "image_id": 311394,
+        "file_name": "000000311394.jpg",
+        "annotation_ids": [
+          448609,
+          341957
+        ]
+      },
+      {
+        "image_id": 49759,
+        "file_name": "000000049759.jpg",
+        "annotation_ids": [
+          305689,
+          549235,
+          456213
+        ]
+      },
+      {
+        "image_id": 398028,
+        "file_name": "000000398028.jpg",
+        "annotation_ids": [
+          543452,
+          524789,
+          2031134
+        ]
+      },
+      {
+        "image_id": 138550,
+        "file_name": "000000138550.jpg",
+        "annotation_ids": [
+          380455,
+          374914,
+          1090923
+        ]
+      },
+      {
+        "image_id": 377723,
+        "file_name": "000000377723.jpg",
+        "annotation_ids": [
+          165136,
+          236918,
+          255363
+        ]
+      },
+      {
+        "image_id": 38576,
+        "file_name": "000000038576.jpg",
+        "annotation_ids": [
+          1105959,
+          1634328,
+          28857
+        ]
+      },
+      {
+        "image_id": 403385,
+        "file_name": "000000403385.jpg",
+        "annotation_ids": [
+          1096418,
+          1131709
+        ]
+      },
+      {
+        "image_id": 498857,
+        "file_name": "000000498857.jpg",
+        "annotation_ids": [
+          594965
+        ]
+      },
+      {
+        "image_id": 485424,
+        "file_name": "000000485424.jpg",
+        "annotation_ids": [
+          87722,
+          1872996,
+          1503758
+        ]
+      },
+      {
+        "image_id": 426376,
+        "file_name": "000000426376.jpg",
+        "annotation_ids": [
+          617773,
+          461619
+        ]
+      },
+      {
+        "image_id": 364126,
+        "file_name": "000000364126.jpg",
+        "annotation_ids": [
+          650969,
+          437585
+        ]
+      },
+      {
+        "image_id": 343453,
+        "file_name": "000000343453.jpg",
+        "annotation_ids": [
+          608485,
+          447895
+        ]
+      },
+      {
+        "image_id": 49269,
+        "file_name": "000000049269.jpg",
+        "annotation_ids": [
+          2447,
+          54326
+        ]
+      },
+      {
+        "image_id": 543581,
+        "file_name": "000000543581.jpg",
+        "annotation_ids": [
+          1149516,
+          1144557,
+          288271
+        ]
+      },
+      {
+        "image_id": 462643,
+        "file_name": "000000462643.jpg",
+        "annotation_ids": [
+          1725788,
+          322436
+        ]
+      },
+      {
+        "image_id": 60886,
+        "file_name": "000000060886.jpg",
+        "annotation_ids": [
+          1681503,
+          1760911,
+          1692535
+        ]
+      },
+      {
+        "image_id": 197870,
+        "file_name": "000000197870.jpg",
+        "annotation_ids": [
+          191020,
+          40802,
+          579151
+        ]
+      },
+      {
+        "image_id": 262048,
+        "file_name": "000000262048.jpg",
+        "annotation_ids": [
+          560025,
+          507434,
+          2152554
+        ]
+      },
+      {
+        "image_id": 231237,
+        "file_name": "000000231237.jpg",
+        "annotation_ids": [
+          23210,
+          1151195
+        ]
+      },
+      {
+        "image_id": 2587,
+        "file_name": "000000002587.jpg",
+        "annotation_ids": [
+          1042327,
+          1078530
+        ]
+      },
+      {
+        "image_id": 495146,
+        "file_name": "000000495146.jpg",
+        "annotation_ids": [
+          1738598,
+          1762508,
+          1801617
+        ]
+      },
+      {
+        "image_id": 472298,
+        "file_name": "000000472298.jpg",
+        "annotation_ids": [
+          194220,
+          178147,
+          227825
+        ]
+      },
+      {
+        "image_id": 250137,
+        "file_name": "000000250137.jpg",
+        "annotation_ids": [
+          1274221,
+          1224150,
+          288056
+        ]
+      },
+      {
+        "image_id": 187236,
+        "file_name": "000000187236.jpg",
+        "annotation_ids": [
+          2224041,
+          1816521,
+          48073
+        ]
+      },
+      {
+        "image_id": 35682,
+        "file_name": "000000035682.jpg",
+        "annotation_ids": [
+          671606,
+          1927521,
+          1574063
+        ]
+      },
+      {
+        "image_id": 396200,
+        "file_name": "000000396200.jpg",
+        "annotation_ids": [
+          639796,
+          406873,
+          1708056
+        ]
+      },
+      {
+        "image_id": 13348,
+        "file_name": "000000013348.jpg",
+        "annotation_ids": [
+          2017079,
+          1198133,
+          1198098
+        ]
+      },
+      {
+        "image_id": 28285,
+        "file_name": "000000028285.jpg",
+        "annotation_ids": [
+          338293
+        ]
+      },
+      {
+        "image_id": 396568,
+        "file_name": "000000396568.jpg",
+        "annotation_ids": [
+          175143
+        ]
+      },
+      {
+        "image_id": 113589,
+        "file_name": "000000113589.jpg",
+        "annotation_ids": [
+          1072662,
+          1072345,
+          1047654
+        ]
+      },
+      {
+        "image_id": 496571,
+        "file_name": "000000496571.jpg",
+        "annotation_ids": [
+          1523506,
+          705807,
+          327439
+        ]
+      },
+      {
+        "image_id": 451043,
+        "file_name": "000000451043.jpg",
+        "annotation_ids": [
+          471411,
+          1457808
+        ]
+      },
+      {
+        "image_id": 311190,
+        "file_name": "000000311190.jpg",
+        "annotation_ids": [
+          1217552,
+          9057
+        ]
+      },
+      {
+        "image_id": 184321,
+        "file_name": "000000184321.jpg",
+        "annotation_ids": [
+          171481
+        ]
+      },
+      {
+        "image_id": 491757,
+        "file_name": "000000491757.jpg",
+        "annotation_ids": [
+          47948,
+          319322
+        ]
+      },
+      {
+        "image_id": 233825,
+        "file_name": "000000233825.jpg",
+        "annotation_ids": [
+          1662748,
+          1662606,
+          1662808
+        ]
+      },
+      {
+        "image_id": 25386,
+        "file_name": "000000025386.jpg",
+        "annotation_ids": [
+          528465,
+          1938613,
+          522101
+        ]
+      },
+      {
+        "image_id": 356428,
+        "file_name": "000000356428.jpg",
+        "annotation_ids": [
+          1543787,
+          1825872,
+          1545989
+        ]
+      },
+      {
+        "image_id": 506004,
+        "file_name": "000000506004.jpg",
+        "annotation_ids": [
+          1666493,
+          340084,
+          178087
+        ]
+      },
+      {
+        "image_id": 343524,
+        "file_name": "000000343524.jpg",
+        "annotation_ids": [
+          660361,
+          304409,
+          452583
+        ]
+      },
+      {
+        "image_id": 508370,
+        "file_name": "000000508370.jpg",
+        "annotation_ids": [
+          1204446,
+          680623,
+          501765
+        ]
+      },
+      {
+        "image_id": 68078,
+        "file_name": "000000068078.jpg",
+        "annotation_ids": [
+          1131095,
+          371902,
+          1097163
+        ]
+      },
+      {
+        "image_id": 281693,
+        "file_name": "000000281693.jpg",
+        "annotation_ids": [
+          1368983,
+          401251,
+          1363330
+        ]
+      },
+      {
+        "image_id": 103723,
+        "file_name": "000000103723.jpg",
+        "annotation_ids": [
+          1684612,
+          470297,
+          1704934
+        ]
+      },
+      {
+        "image_id": 359781,
+        "file_name": "000000359781.jpg",
+        "annotation_ids": [
+          594471
+        ]
+      },
+      {
+        "image_id": 1584,
+        "file_name": "000000001584.jpg",
+        "annotation_ids": [
+          1794632,
+          542102,
+          541559
+        ]
+      },
+      {
+        "image_id": 71938,
+        "file_name": "000000071938.jpg",
+        "annotation_ids": [
+          322025,
+          2225513,
+          497969
+        ]
+      },
+      {
+        "image_id": 114871,
+        "file_name": "000000114871.jpg",
+        "annotation_ids": [
+          1960412,
+          1043327
+        ]
+      },
+      {
+        "image_id": 478286,
+        "file_name": "000000478286.jpg",
+        "annotation_ids": [
+          171944
+        ]
+      },
+      {
+        "image_id": 301376,
+        "file_name": "000000301376.jpg",
+        "annotation_ids": [
+          188580,
+          1767500,
+          243927
+        ]
+      },
+      {
+        "image_id": 580294,
+        "file_name": "000000580294.jpg",
+        "annotation_ids": [
+          1997907,
+          716238,
+          1981038
+        ]
+      },
+      {
+        "image_id": 522638,
+        "file_name": "000000522638.jpg",
+        "annotation_ids": [
+          1161425
+        ]
+      },
+      {
+        "image_id": 1532,
+        "file_name": "000000001532.jpg",
+        "annotation_ids": [
+          1776781,
+          1770368,
+          345091
+        ]
+      },
+      {
+        "image_id": 388846,
+        "file_name": "000000388846.jpg",
+        "annotation_ids": [
+          377082,
+          2013263,
+          1429526
+        ]
+      },
+      {
+        "image_id": 213171,
+        "file_name": "000000213171.jpg",
+        "annotation_ids": [
+          432019,
+          635557
+        ]
+      },
+      {
+        "image_id": 85376,
+        "file_name": "000000085376.jpg",
+        "annotation_ids": [
+          151487,
+          1772354,
+          139161
+        ]
+      },
+      {
+        "image_id": 429718,
+        "file_name": "000000429718.jpg",
+        "annotation_ids": [
+          186385,
+          169981
+        ]
+      },
+      {
+        "image_id": 31118,
+        "file_name": "000000031118.jpg",
+        "annotation_ids": [
+          2009982,
+          335284,
+          499379
+        ]
+      },
+      {
+        "image_id": 282912,
+        "file_name": "000000282912.jpg",
+        "annotation_ids": [
+          596213
+        ]
+      },
+      {
+        "image_id": 51938,
+        "file_name": "000000051938.jpg",
+        "annotation_ids": [
+          1257873,
+          1275009,
+          1272209
+        ]
+      },
+      {
+        "image_id": 429623,
+        "file_name": "000000429623.jpg",
+        "annotation_ids": [
+          1076480,
+          2184477,
+          1583673
+        ]
+      },
+      {
+        "image_id": 145620,
+        "file_name": "000000145620.jpg",
+        "annotation_ids": [
+          228944,
+          1790099,
+          231130
+        ]
+      },
+      {
+        "image_id": 518213,
+        "file_name": "000000518213.jpg",
+        "annotation_ids": [
+          1819291,
+          73440
+        ]
+      },
+      {
+        "image_id": 112298,
+        "file_name": "000000112298.jpg",
+        "annotation_ids": [
+          79572,
+          83427,
+          1869122
+        ]
+      },
+      {
+        "image_id": 67310,
+        "file_name": "000000067310.jpg",
+        "annotation_ids": [
+          506435,
+          557482,
+          2191728
+        ]
+      },
+      {
+        "image_id": 124798,
+        "file_name": "000000124798.jpg",
+        "annotation_ids": [
+          1245024,
+          1830048,
+          362348
+        ]
+      },
+      {
+        "image_id": 312489,
+        "file_name": "000000312489.jpg",
+        "annotation_ids": [
+          482173,
+          653512,
+          1802046
+        ]
+      },
+      {
+        "image_id": 221291,
+        "file_name": "000000221291.jpg",
+        "annotation_ids": [
+          452143,
+          623282
+        ]
+      },
+      {
+        "image_id": 400922,
+        "file_name": "000000400922.jpg",
+        "annotation_ids": [
+          334234,
+          159505
+        ]
+      },
+      {
+        "image_id": 301718,
+        "file_name": "000000301718.jpg",
+        "annotation_ids": [
+          1523555,
+          696427,
+          1888567
+        ]
+      },
+      {
+        "image_id": 236592,
+        "file_name": "000000236592.jpg",
+        "annotation_ids": [
+          1121088,
+          8522
+        ]
+      },
+      {
+        "image_id": 520531,
+        "file_name": "000000520531.jpg",
+        "annotation_ids": [
+          1662699,
+          1662462,
+          1674545
+        ]
+      },
+      {
+        "image_id": 457559,
+        "file_name": "000000457559.jpg",
+        "annotation_ids": [
+          1722689,
+          485981,
+          474981
+        ]
+      },
+      {
+        "image_id": 136633,
+        "file_name": "000000136633.jpg",
+        "annotation_ids": [
+          1040276,
+          1758804,
+          2074355
+        ]
+      },
+      {
+        "image_id": 459467,
+        "file_name": "000000459467.jpg",
+        "annotation_ids": [
+          157013
+        ]
+      },
+      {
+        "image_id": 124636,
+        "file_name": "000000124636.jpg",
+        "annotation_ids": [
+          76202,
+          71914,
+          1408112
+        ]
+      },
+      {
+        "image_id": 73326,
+        "file_name": "000000073326.jpg",
+        "annotation_ids": [
+          1490729,
+          1492852,
+          1490440
+        ]
+      },
+      {
+        "image_id": 47740,
+        "file_name": "000000047740.jpg",
+        "annotation_ids": [
+          489230,
+          1269043,
+          621404
+        ]
+      },
+      {
+        "image_id": 484893,
+        "file_name": "000000484893.jpg",
+        "annotation_ids": [
+          207023,
+          65217,
+          65756
+        ]
+      },
+      {
+        "image_id": 312278,
+        "file_name": "000000312278.jpg",
+        "annotation_ids": [
+          1186317,
+          1186042
+        ]
+      },
+      {
+        "image_id": 222559,
+        "file_name": "000000222559.jpg",
+        "annotation_ids": [
+          1801519,
+          442737,
+          217951
+        ]
+      },
+      {
+        "image_id": 311950,
+        "file_name": "000000311950.jpg",
+        "annotation_ids": [
+          1067843
+        ]
+      },
+      {
+        "image_id": 129113,
+        "file_name": "000000129113.jpg",
+        "annotation_ids": [
+          1529722,
+          391138
+        ]
+      },
+      {
+        "image_id": 527616,
+        "file_name": "000000527616.jpg",
+        "annotation_ids": [
+          190238,
+          30704,
+          2224158
+        ]
+      },
+      {
+        "image_id": 470121,
+        "file_name": "000000470121.jpg",
+        "annotation_ids": [
+          718541,
+          1084007,
+          716545
+        ]
+      },
+      {
+        "image_id": 383676,
+        "file_name": "000000383676.jpg",
+        "annotation_ids": [
+          601211,
+          600460
+        ]
+      },
+      {
+        "image_id": 506656,
+        "file_name": "000000506656.jpg",
+        "annotation_ids": [
+          2210294,
+          1404443,
+          135945
+        ]
+      },
+      {
+        "image_id": 508730,
+        "file_name": "000000508730.jpg",
+        "annotation_ids": [
+          1644181,
+          1590639,
+          1967579
+        ]
+      },
+      {
+        "image_id": 7888,
+        "file_name": "000000007888.jpg",
+        "annotation_ids": [
+          335057,
+          1664819
+        ]
+      },
+      {
+        "image_id": 166166,
+        "file_name": "000000166166.jpg",
+        "annotation_ids": [
+          100243,
+          1152716,
+          1588418
+        ]
+      },
+      {
+        "image_id": 546976,
+        "file_name": "000000546976.jpg",
+        "annotation_ids": [
+          194132,
+          149367,
+          1882170
+        ]
+      },
+      {
+        "image_id": 167128,
+        "file_name": "000000167128.jpg",
+        "annotation_ids": [
+          581921,
+          583796,
+          581408
+        ]
+      },
+      {
+        "image_id": 31749,
+        "file_name": "000000031749.jpg",
+        "annotation_ids": [
+          2197091
+        ]
+      },
+      {
+        "image_id": 507893,
+        "file_name": "000000507893.jpg",
+        "annotation_ids": [
+          1643851,
+          1093712
+        ]
+      },
+      {
+        "image_id": 274460,
+        "file_name": "000000274460.jpg",
+        "annotation_ids": [
+          1321351,
+          1764588,
+          1302718
+        ]
+      },
+      {
+        "image_id": 280710,
+        "file_name": "000000280710.jpg",
+        "annotation_ids": [
+          237810,
+          411115,
+          188637
+        ]
+      },
+      {
+        "image_id": 545958,
+        "file_name": "000000545958.jpg",
+        "annotation_ids": [
+          70279
+        ]
+      },
+      {
+        "image_id": 234660,
+        "file_name": "000000234660.jpg",
+        "annotation_ids": [
+          248607,
+          1366798
+        ]
+      },
+      {
+        "image_id": 160772,
+        "file_name": "000000160772.jpg",
+        "annotation_ids": [
+          261244,
+          263486,
+          472764
+        ]
+      },
+      {
+        "image_id": 464251,
+        "file_name": "000000464251.jpg",
+        "annotation_ids": [
+          373283,
+          40076,
+          289298
+        ]
+      },
+      {
+        "image_id": 544052,
+        "file_name": "000000544052.jpg",
+        "annotation_ids": [
+          638392,
+          1474481
+        ]
+      },
+      {
+        "image_id": 157213,
+        "file_name": "000000157213.jpg",
+        "annotation_ids": [
+          580987
+        ]
+      },
+      {
+        "image_id": 91406,
+        "file_name": "000000091406.jpg",
+        "annotation_ids": [
+          1149808,
+          234594,
+          1891171
+        ]
+      },
+      {
+        "image_id": 265816,
+        "file_name": "000000265816.jpg",
+        "annotation_ids": [
+          206411,
+          1609233,
+          1610375
+        ]
+      },
+      {
+        "image_id": 105014,
+        "file_name": "000000105014.jpg",
+        "annotation_ids": [
+          1059109,
+          688351,
+          1560469
+        ]
+      },
+      {
+        "image_id": 357748,
+        "file_name": "000000357748.jpg",
+        "annotation_ids": [
+          225661,
+          214757,
+          1726086
+        ]
+      },
+      {
+        "image_id": 255747,
+        "file_name": "000000255747.jpg",
+        "annotation_ids": [
+          308854,
+          1554286,
+          1619065
+        ]
+      },
+      {
+        "image_id": 578500,
+        "file_name": "000000578500.jpg",
+        "annotation_ids": [
+          1152967,
+          107211,
+          106031
+        ]
+      },
+      {
+        "image_id": 237864,
+        "file_name": "000000237864.jpg",
+        "annotation_ids": [
+          4310,
+          580034
+        ]
+      },
+      {
+        "image_id": 106563,
+        "file_name": "000000106563.jpg",
+        "annotation_ids": [
+          337381
+        ]
+      },
+      {
+        "image_id": 415194,
+        "file_name": "000000415194.jpg",
+        "annotation_ids": [
+          1506327,
+          2100550,
+          1904832
+        ]
+      },
+      {
+        "image_id": 581357,
+        "file_name": "000000581357.jpg",
+        "annotation_ids": [
+          556261,
+          2149057,
+          1698852
+        ]
+      },
+      {
+        "image_id": 404922,
+        "file_name": "000000404922.jpg",
+        "annotation_ids": [
+          544170,
+          656341,
+          1710675
+        ]
+      },
+      {
+        "image_id": 506933,
+        "file_name": "000000506933.jpg",
+        "annotation_ids": [
+          1147645,
+          442314,
+          1144901
+        ]
+      },
+      {
+        "image_id": 84362,
+        "file_name": "000000084362.jpg",
+        "annotation_ids": [
+          2231413,
+          1932147,
+          2231426
+        ]
+      },
+      {
+        "image_id": 356432,
+        "file_name": "000000356432.jpg",
+        "annotation_ids": [
+          1505901,
+          1884019,
+          1115602
+        ]
+      },
+      {
+        "image_id": 179214,
+        "file_name": "000000179214.jpg",
+        "annotation_ids": [
+          1072227
+        ]
+      },
+      {
+        "image_id": 214753,
+        "file_name": "000000214753.jpg",
+        "annotation_ids": [
+          273821,
+          56944,
+          187444
+        ]
+      },
+      {
+        "image_id": 23034,
+        "file_name": "000000023034.jpg",
+        "annotation_ids": [
+          220963,
+          190083,
+          53565
+        ]
+      },
+      {
+        "image_id": 173830,
+        "file_name": "000000173830.jpg",
+        "annotation_ids": [
+          521392,
+          608933
+        ]
+      },
+      {
+        "image_id": 451571,
+        "file_name": "000000451571.jpg",
+        "annotation_ids": [
+          1941497,
+          1554556,
+          1071439
+        ]
+      },
+      {
+        "image_id": 535306,
+        "file_name": "000000535306.jpg",
+        "annotation_ids": [
+          643293,
+          430933
+        ]
+      },
+      {
+        "image_id": 90956,
+        "file_name": "000000090956.jpg",
+        "annotation_ids": [
+          607959,
+          459010
+        ]
+      },
+      {
+        "image_id": 460229,
+        "file_name": "000000460229.jpg",
+        "annotation_ids": [
+          402562,
+          407291,
+          397553
+        ]
+      },
+      {
+        "image_id": 458410,
+        "file_name": "000000458410.jpg",
+        "annotation_ids": [
+          1873978,
+          1989212,
+          1497605
+        ]
+      },
+      {
+        "image_id": 557672,
+        "file_name": "000000557672.jpg",
+        "annotation_ids": [
+          282362,
+          502067,
+          503196
+        ]
+      },
+      {
+        "image_id": 64462,
+        "file_name": "000000064462.jpg",
+        "annotation_ids": [
+          444250,
+          613521
+        ]
+      },
+      {
+        "image_id": 579070,
+        "file_name": "000000579070.jpg",
+        "annotation_ids": [
+          1887337,
+          1936672,
+          1930368
+        ]
+      },
+      {
+        "image_id": 542127,
+        "file_name": "000000542127.jpg",
+        "annotation_ids": [
+          1297285,
+          1330545,
+          1305291
+        ]
+      },
+      {
+        "image_id": 382088,
+        "file_name": "000000382088.jpg",
+        "annotation_ids": [
+          56733
+        ]
+      },
+      {
+        "image_id": 233238,
+        "file_name": "000000233238.jpg",
+        "annotation_ids": [
+          1579366,
+          1277870,
+          1897034
+        ]
+      },
+      {
+        "image_id": 455448,
+        "file_name": "000000455448.jpg",
+        "annotation_ids": [
+          501976,
+          1087990,
+          1203965
+        ]
+      },
+      {
+        "image_id": 235057,
+        "file_name": "000000235057.jpg",
+        "annotation_ids": [
+          600296
+        ]
+      },
+      {
+        "image_id": 568690,
+        "file_name": "000000568690.jpg",
+        "annotation_ids": [
+          1092201,
+          51485
+        ]
+      },
+      {
+        "image_id": 425702,
+        "file_name": "000000425702.jpg",
+        "annotation_ids": [
+          473482,
+          652048
+        ]
+      },
+      {
+        "image_id": 378116,
+        "file_name": "000000378116.jpg",
+        "annotation_ids": [
+          1862535,
+          514927
+        ]
+      },
+      {
+        "image_id": 469067,
+        "file_name": "000000469067.jpg",
+        "annotation_ids": [
+          210511,
+          319289,
+          329572
+        ]
+      },
+      {
+        "image_id": 433980,
+        "file_name": "000000433980.jpg",
+        "annotation_ids": [
+          539682,
+          327404
+        ]
+      },
+      {
+        "image_id": 318138,
+        "file_name": "000000318138.jpg",
+        "annotation_ids": [
+          1972554,
+          2160256,
+          1972494
+        ]
+      },
+      {
+        "image_id": 177934,
+        "file_name": "000000177934.jpg",
+        "annotation_ids": [
+          261724,
+          134933,
+          398874
+        ]
+      },
+      {
+        "image_id": 218249,
+        "file_name": "000000218249.jpg",
+        "annotation_ids": [
+          309664,
+          1961466
+        ]
+      },
+      {
+        "image_id": 144984,
+        "file_name": "000000144984.jpg",
+        "annotation_ids": [
+          203803,
+          1604338,
+          111701
+        ]
+      },
+      {
+        "image_id": 25057,
+        "file_name": "000000025057.jpg",
+        "annotation_ids": [
+          2152357,
+          1241446,
+          602133
+        ]
+      },
+      {
+        "image_id": 191288,
+        "file_name": "000000191288.jpg",
+        "annotation_ids": [
+          214018,
+          59605
+        ]
+      },
+      {
+        "image_id": 356498,
+        "file_name": "000000356498.jpg",
+        "annotation_ids": [
+          2231125,
+          2231114
+        ]
+      },
+      {
+        "image_id": 253433,
+        "file_name": "000000253433.jpg",
+        "annotation_ids": [
+          115606,
+          1159335
+        ]
+      },
+      {
+        "image_id": 24021,
+        "file_name": "000000024021.jpg",
+        "annotation_ids": [
+          1294474,
+          1324070,
+          2080631
+        ]
+      },
+      {
+        "image_id": 570664,
+        "file_name": "000000570664.jpg",
+        "annotation_ids": [
+          1816483,
+          49525,
+          1714352
+        ]
+      },
+      {
+        "image_id": 449406,
+        "file_name": "000000449406.jpg",
+        "annotation_ids": [
+          590515
+        ]
+      },
+      {
+        "image_id": 151629,
+        "file_name": "000000151629.jpg",
+        "annotation_ids": [
+          1729203,
+          655739,
+          1459374
+        ]
+      },
+      {
+        "image_id": 453040,
+        "file_name": "000000453040.jpg",
+        "annotation_ids": [
+          2130944,
+          1083837
+        ]
+      },
+      {
+        "image_id": 245026,
+        "file_name": "000000245026.jpg",
+        "annotation_ids": [
+          1649058,
+          1084546,
+          516417
+        ]
+      },
+      {
+        "image_id": 470773,
+        "file_name": "000000470773.jpg",
+        "annotation_ids": [
+          1896555,
+          1533519,
+          1926346
+        ]
+      },
+      {
+        "image_id": 372819,
+        "file_name": "000000372819.jpg",
+        "annotation_ids": [
+          201291,
+          1964230,
+          16385
+        ]
+      },
+      {
+        "image_id": 456865,
+        "file_name": "000000456865.jpg",
+        "annotation_ids": [
+          158523
+        ]
+      },
+      {
+        "image_id": 294350,
+        "file_name": "000000294350.jpg",
+        "annotation_ids": [
+          1229576,
+          454947,
+          2162288
+        ]
+      },
+      {
+        "image_id": 484760,
+        "file_name": "000000484760.jpg",
+        "annotation_ids": [
+          334547
+        ]
+      },
+      {
+        "image_id": 108495,
+        "file_name": "000000108495.jpg",
+        "annotation_ids": [
+          487402,
+          639088
+        ]
+      },
+      {
+        "image_id": 40036,
+        "file_name": "000000040036.jpg",
+        "annotation_ids": [
+          56237,
+          197377,
+          2129070
+        ]
+      },
+      {
+        "image_id": 97230,
+        "file_name": "000000097230.jpg",
+        "annotation_ids": [
+          1821114,
+          584061
+        ]
+      },
+      {
+        "image_id": 357816,
+        "file_name": "000000357816.jpg",
+        "annotation_ids": [
+          1472020,
+          2158954,
+          305826
+        ]
+      },
+      {
+        "image_id": 465179,
+        "file_name": "000000465179.jpg",
+        "annotation_ids": [
+          514707,
+          1998975,
+          342930
+        ]
+      },
+      {
+        "image_id": 119995,
+        "file_name": "000000119995.jpg",
+        "annotation_ids": [
+          657937,
+          2001021,
+          1251248
+        ]
+      },
+      {
+        "image_id": 91500,
+        "file_name": "000000091500.jpg",
+        "annotation_ids": [
+          2214690,
+          377718,
+          2215190
+        ]
+      },
+      {
+        "image_id": 359937,
+        "file_name": "000000359937.jpg",
+        "annotation_ids": [
+          169357,
+          168880
+        ]
+      },
+      {
+        "image_id": 86755,
+        "file_name": "000000086755.jpg",
+        "annotation_ids": [
+          613377,
+          1263760,
+          610264
+        ]
+      },
+      {
+        "image_id": 394559,
+        "file_name": "000000394559.jpg",
+        "annotation_ids": [
+          451024,
+          656579
+        ]
+      },
+      {
+        "image_id": 463802,
+        "file_name": "000000463802.jpg",
+        "annotation_ids": [
+          1995248,
+          656126,
+          521154
+        ]
+      },
+      {
+        "image_id": 217753,
+        "file_name": "000000217753.jpg",
+        "annotation_ids": [
+          1556492,
+          1557564,
+          1053886
+        ]
+      },
+      {
+        "image_id": 325527,
+        "file_name": "000000325527.jpg",
+        "annotation_ids": [
+          1163023
+        ]
+      },
+      {
+        "image_id": 577959,
+        "file_name": "000000577959.jpg",
+        "annotation_ids": [
+          459708,
+          622771
+        ]
+      },
+      {
+        "image_id": 318114,
+        "file_name": "000000318114.jpg",
+        "annotation_ids": [
+          1929059,
+          2217400,
+          1881218
+        ]
+      },
+      {
+        "image_id": 258911,
+        "file_name": "000000258911.jpg",
+        "annotation_ids": [
+          2015085,
+          74427,
+          191936
+        ]
+      },
+      {
+        "image_id": 353096,
+        "file_name": "000000353096.jpg",
+        "annotation_ids": [
+          34529,
+          1105076,
+          1116633
+        ]
+      },
+      {
+        "image_id": 140583,
+        "file_name": "000000140583.jpg",
+        "annotation_ids": [
+          369069,
+          394964,
+          1820880
+        ]
+      },
+      {
+        "image_id": 532575,
+        "file_name": "000000532575.jpg",
+        "annotation_ids": [
+          4318,
+          177574
+        ]
+      },
+      {
+        "image_id": 319184,
+        "file_name": "000000319184.jpg",
+        "annotation_ids": [
+          429156,
+          453733,
+          535260
+        ]
+      },
+      {
+        "image_id": 252776,
+        "file_name": "000000252776.jpg",
+        "annotation_ids": [
+          479474,
+          1723860,
+          659602
+        ]
+      },
+      {
+        "image_id": 94157,
+        "file_name": "000000094157.jpg",
+        "annotation_ids": [
+          568188,
+          569254,
+          1308627
+        ]
+      },
+      {
+        "image_id": 66841,
+        "file_name": "000000066841.jpg",
+        "annotation_ids": [
+          708199,
+          709000,
+          1870847
+        ]
+      },
+      {
+        "image_id": 559842,
+        "file_name": "000000559842.jpg",
+        "annotation_ids": [
+          1314796,
+          1312552,
+          1505159
+        ]
+      },
+      {
+        "image_id": 574425,
+        "file_name": "000000574425.jpg",
+        "annotation_ids": [
+          1794523,
+          365983
+        ]
+      },
+      {
+        "image_id": 512248,
+        "file_name": "000000512248.jpg",
+        "annotation_ids": [
+          336871
+        ]
+      },
+      {
+        "image_id": 550714,
+        "file_name": "000000550714.jpg",
+        "annotation_ids": [
+          1711040,
+          1041530
+        ]
+      },
+      {
+        "image_id": 206218,
+        "file_name": "000000206218.jpg",
+        "annotation_ids": [
+          1098254,
+          1634749
+        ]
+      },
+      {
+        "image_id": 361730,
+        "file_name": "000000361730.jpg",
+        "annotation_ids": [
+          570347,
+          1825581,
+          570235
+        ]
+      },
+      {
+        "image_id": 547502,
+        "file_name": "000000547502.jpg",
+        "annotation_ids": [
+          17832,
+          18297,
+          604085
+        ]
+      },
+      {
+        "image_id": 60347,
+        "file_name": "000000060347.jpg",
+        "annotation_ids": [
+          575500,
+          463569
+        ]
+      },
+      {
+        "image_id": 171190,
+        "file_name": "000000171190.jpg",
+        "annotation_ids": [
+          1499225,
+          1499698,
+          2163607
+        ]
+      },
+      {
+        "image_id": 205105,
+        "file_name": "000000205105.jpg",
+        "annotation_ids": [
+          1462026,
+          1460094,
+          1462167
+        ]
+      },
+      {
+        "image_id": 76417,
+        "file_name": "000000076417.jpg",
+        "annotation_ids": [
+          404613,
+          136901,
+          12379
+        ]
+      },
+      {
+        "image_id": 374982,
+        "file_name": "000000374982.jpg",
+        "annotation_ids": [
+          673784,
+          385969,
+          1964844
+        ]
+      },
+      {
+        "image_id": 463527,
+        "file_name": "000000463527.jpg",
+        "annotation_ids": [
+          1517042,
+          1918410,
+          310559
+        ]
+      },
+      {
+        "image_id": 425226,
+        "file_name": "000000425226.jpg",
+        "annotation_ids": [
+          80610,
+          1668132,
+          82527
+        ]
+      },
+      {
+        "image_id": 384670,
+        "file_name": "000000384670.jpg",
+        "annotation_ids": [
+          490428,
+          1854505,
+          487266
+        ]
+      },
+      {
+        "image_id": 403817,
+        "file_name": "000000403817.jpg",
+        "annotation_ids": [
+          1968569,
+          1101988,
+          46299
+        ]
+      },
+      {
+        "image_id": 531135,
+        "file_name": "000000531135.jpg",
+        "annotation_ids": [
+          1715527,
+          1285784,
+          631621
+        ]
+      },
+      {
+        "image_id": 336265,
+        "file_name": "000000336265.jpg",
+        "annotation_ids": [
+          604835,
+          425666
+        ]
+      },
+      {
+        "image_id": 45229,
+        "file_name": "000000045229.jpg",
+        "annotation_ids": [
+          1128228,
+          1955872,
+          1650257
+        ]
+      },
+      {
+        "image_id": 5992,
+        "file_name": "000000005992.jpg",
+        "annotation_ids": [
+          63576,
+          1405125,
+          63457
+        ]
+      },
+      {
+        "image_id": 260105,
+        "file_name": "000000260105.jpg",
+        "annotation_ids": [
+          676251,
+          686991,
+          1527746
+        ]
+      },
+      {
+        "image_id": 234413,
+        "file_name": "000000234413.jpg",
+        "annotation_ids": [
+          1093981
+        ]
+      },
+      {
+        "image_id": 521231,
+        "file_name": "000000521231.jpg",
+        "annotation_ids": [
+          586198
+        ]
+      },
+      {
+        "image_id": 167540,
+        "file_name": "000000167540.jpg",
+        "annotation_ids": [
+          161096
+        ]
+      },
+      {
+        "image_id": 172396,
+        "file_name": "000000172396.jpg",
+        "annotation_ids": [
+          1121896,
+          1072013
+        ]
+      },
+      {
+        "image_id": 121591,
+        "file_name": "000000121591.jpg",
+        "annotation_ids": [
+          642208,
+          473391
+        ]
+      },
+      {
+        "image_id": 377882,
+        "file_name": "000000377882.jpg",
+        "annotation_ids": [
+          1802965,
+          1479247,
+          1862908
+        ]
+      },
+      {
+        "image_id": 10363,
+        "file_name": "000000010363.jpg",
+        "annotation_ids": [
+          2168366,
+          138210,
+          80785
+        ]
+      },
+      {
+        "image_id": 474854,
+        "file_name": "000000474854.jpg",
+        "annotation_ids": [
+          102786,
+          1042325,
+          122353
+        ]
+      },
+      {
+        "image_id": 207585,
+        "file_name": "000000207585.jpg",
+        "annotation_ids": [
+          1159956,
+          1163041,
+          1840416
+        ]
+      },
+      {
+        "image_id": 261888,
+        "file_name": "000000261888.jpg",
+        "annotation_ids": [
+          1163973,
+          204595,
+          1809623
+        ]
+      },
+      {
+        "image_id": 276921,
+        "file_name": "000000276921.jpg",
+        "annotation_ids": [
+          1163276,
+          1163140
+        ]
+      },
+      {
+        "image_id": 302165,
+        "file_name": "000000302165.jpg",
+        "annotation_ids": [
+          74138,
+          279184,
+          279214
+        ]
+      },
+      {
+        "image_id": 439994,
+        "file_name": "000000439994.jpg",
+        "annotation_ids": [
+          2063818,
+          1472283,
+          1689085
+        ]
+      },
+      {
+        "image_id": 286182,
+        "file_name": "000000286182.jpg",
+        "annotation_ids": [
+          90213,
+          1915565,
+          1055482
+        ]
+      },
+      {
+        "image_id": 426329,
+        "file_name": "000000426329.jpg",
+        "annotation_ids": [
+          1089744,
+          1576785,
+          1090235
+        ]
+      },
+      {
+        "image_id": 84752,
+        "file_name": "000000084752.jpg",
+        "annotation_ids": [
+          158339,
+          1352940,
+          2051157
+        ]
+      },
+      {
+        "image_id": 581482,
+        "file_name": "000000581482.jpg",
+        "annotation_ids": [
+          340179,
+          2145120
+        ]
+      },
+      {
+        "image_id": 17627,
+        "file_name": "000000017627.jpg",
+        "annotation_ids": [
+          196731,
+          2006197,
+          135748
+        ]
+      },
+      {
+        "image_id": 417085,
+        "file_name": "000000417085.jpg",
+        "annotation_ids": [
+          2177124,
+          73248
+        ]
+      },
+      {
+        "image_id": 541664,
+        "file_name": "000000541664.jpg",
+        "annotation_ids": [
+          1970757,
+          1115394
+        ]
+      },
+      {
+        "image_id": 223090,
+        "file_name": "000000223090.jpg",
+        "annotation_ids": [
+          1064779,
+          692843,
+          1063688
+        ]
+      },
+      {
+        "image_id": 135872,
+        "file_name": "000000135872.jpg",
+        "annotation_ids": [
+          1502265,
+          1138037,
+          1971971
+        ]
+      },
+      {
+        "image_id": 563267,
+        "file_name": "000000563267.jpg",
+        "annotation_ids": [
+          1961548,
+          194360,
+          93359
+        ]
+      },
+      {
+        "image_id": 322844,
+        "file_name": "000000322844.jpg",
+        "annotation_ids": [
+          578924,
+          1160688
+        ]
+      },
+      {
+        "image_id": 343934,
+        "file_name": "000000343934.jpg",
+        "annotation_ids": [
+          150977
+        ]
+      },
+      {
+        "image_id": 18380,
+        "file_name": "000000018380.jpg",
+        "annotation_ids": [
+          717977,
+          1891995,
+          703294
+        ]
+      },
+      {
+        "image_id": 439290,
+        "file_name": "000000439290.jpg",
+        "annotation_ids": [
+          1041639,
+          1043850,
+          1542190
+        ]
+      },
+      {
+        "image_id": 203546,
+        "file_name": "000000203546.jpg",
+        "annotation_ids": [
+          587025
+        ]
+      },
+      {
+        "image_id": 507797,
+        "file_name": "000000507797.jpg",
+        "annotation_ids": [
+          2050520,
+          237348,
+          234489
+        ]
+      },
+      {
+        "image_id": 78032,
+        "file_name": "000000078032.jpg",
+        "annotation_ids": [
+          575086,
+          1812360,
+          1801107
+        ]
+      },
+      {
+        "image_id": 274687,
+        "file_name": "000000274687.jpg",
+        "annotation_ids": [
+          315298,
+          125183,
+          106936
+        ]
+      },
+      {
+        "image_id": 571943,
+        "file_name": "000000571943.jpg",
+        "annotation_ids": [
+          404183
+        ]
+      },
+      {
+        "image_id": 36678,
+        "file_name": "000000036678.jpg",
+        "annotation_ids": [
+          177483,
+          177799,
+          1665704
+        ]
+      },
+      {
+        "image_id": 537812,
+        "file_name": "000000537812.jpg",
+        "annotation_ids": [
+          1588513,
+          1093961
+        ]
+      },
+      {
+        "image_id": 294695,
+        "file_name": "000000294695.jpg",
+        "annotation_ids": [
+          476303,
+          529378,
+          1677626
+        ]
+      },
+      {
+        "image_id": 29397,
+        "file_name": "000000029397.jpg",
+        "annotation_ids": [
+          575411,
+          449985
+        ]
+      },
+      {
+        "image_id": 568147,
+        "file_name": "000000568147.jpg",
+        "annotation_ids": [
+          418500,
+          1250365,
+          2008228
+        ]
+      },
+      {
+        "image_id": 294783,
+        "file_name": "000000294783.jpg",
+        "annotation_ids": [
+          1991600,
+          99342,
+          1149746
+        ]
+      },
+      {
+        "image_id": 128112,
+        "file_name": "000000128112.jpg",
+        "annotation_ids": [
+          2199675,
+          465203
+        ]
+      },
+      {
+        "image_id": 208901,
+        "file_name": "000000208901.jpg",
+        "annotation_ids": [
+          159265
+        ]
+      },
+      {
+        "image_id": 417911,
+        "file_name": "000000417911.jpg",
+        "annotation_ids": [
+          646606,
+          426686
+        ]
+      },
+      {
+        "image_id": 491071,
+        "file_name": "000000491071.jpg",
+        "annotation_ids": [
+          1132266,
+          1130763
+        ]
+      },
+      {
+        "image_id": 79651,
+        "file_name": "000000079651.jpg",
+        "annotation_ids": [
+          1541876,
+          83672,
+          1041806
+        ]
+      },
+      {
+        "image_id": 320664,
+        "file_name": "000000320664.jpg",
+        "annotation_ids": [
+          693962,
+          1069212,
+          413529
+        ]
+      },
+      {
+        "image_id": 242724,
+        "file_name": "000000242724.jpg",
+        "annotation_ids": [
+          59480,
+          58312,
+          2177010
+        ]
+      },
+      {
+        "image_id": 7281,
+        "file_name": "000000007281.jpg",
+        "annotation_ids": [
+          1222332,
+          1694989,
+          209813
+        ]
+      },
+      {
+        "image_id": 212800,
+        "file_name": "000000212800.jpg",
+        "annotation_ids": [
+          1718811,
+          257842,
+          263982
+        ]
+      },
+      {
+        "image_id": 532129,
+        "file_name": "000000532129.jpg",
+        "annotation_ids": [
+          2107457,
+          1073509,
+          681112
+        ]
+      },
+      {
+        "image_id": 368212,
+        "file_name": "000000368212.jpg",
+        "annotation_ids": [
+          1096288,
+          341976,
+          1221298
+        ]
+      },
+      {
+        "image_id": 411754,
+        "file_name": "000000411754.jpg",
+        "annotation_ids": [
+          1263497,
+          1215017,
+          1284309
+        ]
+      },
+      {
+        "image_id": 191580,
+        "file_name": "000000191580.jpg",
+        "annotation_ids": [
+          2219574,
+          1057212,
+          310361
+        ]
+      },
+      {
+        "image_id": 110999,
+        "file_name": "000000110999.jpg",
+        "annotation_ids": [
+          1048916,
+          1048877,
+          694321
+        ]
+      },
+      {
+        "image_id": 543528,
+        "file_name": "000000543528.jpg",
+        "annotation_ids": [
+          161031
+        ]
+      },
+      {
+        "image_id": 455352,
+        "file_name": "000000455352.jpg",
+        "annotation_ids": [
+          338013,
+          339083
+        ]
+      },
+      {
+        "image_id": 559348,
+        "file_name": "000000559348.jpg",
+        "annotation_ids": [
+          1741568,
+          2008298,
+          1208626
+        ]
+      },
+      {
+        "image_id": 90208,
+        "file_name": "000000090208.jpg",
+        "annotation_ids": [
+          165562,
+          165914,
+          163926
+        ]
+      },
+      {
+        "image_id": 57149,
+        "file_name": "000000057149.jpg",
+        "annotation_ids": [
+          134179,
+          172485,
+          247861
+        ]
+      },
+      {
+        "image_id": 278463,
+        "file_name": "000000278463.jpg",
+        "annotation_ids": [
+          1660396,
+          47910,
+          88569
+        ]
+      },
+      {
+        "image_id": 105923,
+        "file_name": "000000105923.jpg",
+        "annotation_ids": [
+          357720,
+          489215,
+          2012672
+        ]
+      },
+      {
+        "image_id": 145020,
+        "file_name": "000000145020.jpg",
+        "annotation_ids": [
+          1270756,
+          1680811,
+          1277151
+        ]
+      },
+      {
+        "image_id": 392481,
+        "file_name": "000000392481.jpg",
+        "annotation_ids": [
+          1793369
+        ]
+      },
+      {
+        "image_id": 365642,
+        "file_name": "000000365642.jpg",
+        "annotation_ids": [
+          1770350,
+          1623687,
+          362744
+        ]
+      },
+      {
+        "image_id": 270066,
+        "file_name": "000000270066.jpg",
+        "annotation_ids": [
+          396634,
+          149887
+        ]
+      },
+      {
+        "image_id": 450559,
+        "file_name": "000000450559.jpg",
+        "annotation_ids": [
+          639038,
+          421757
+        ]
+      },
+      {
+        "image_id": 360097,
+        "file_name": "000000360097.jpg",
+        "annotation_ids": [
+          1445867,
+          1444166,
+          1447424
+        ]
+      },
+      {
+        "image_id": 466986,
+        "file_name": "000000466986.jpg",
+        "annotation_ids": [
+          693599,
+          1120073,
+          464125
+        ]
+      },
+      {
+        "image_id": 347370,
+        "file_name": "000000347370.jpg",
+        "annotation_ids": [
+          2153880,
+          1051022
+        ]
+      },
+      {
+        "image_id": 441491,
+        "file_name": "000000441491.jpg",
+        "annotation_ids": [
+          490284,
+          482796,
+          671829
+        ]
+      },
+      {
+        "image_id": 50006,
+        "file_name": "000000050006.jpg",
+        "annotation_ids": [
+          181009,
+          177769,
+          180892
+        ]
+      },
+      {
+        "image_id": 401991,
+        "file_name": "000000401991.jpg",
+        "annotation_ids": [
+          317533,
+          49934,
+          2410
+        ]
+      },
+      {
+        "image_id": 281179,
+        "file_name": "000000281179.jpg",
+        "annotation_ids": [
+          1199664,
+          2059217,
+          403356
+        ]
+      },
+      {
+        "image_id": 121417,
+        "file_name": "000000121417.jpg",
+        "annotation_ids": [
+          1719521,
+          1812518,
+          503073
+        ]
+      },
+      {
+        "image_id": 285047,
+        "file_name": "000000285047.jpg",
+        "annotation_ids": [
+          440667,
+          671160,
+          327402
+        ]
+      },
+      {
+        "image_id": 245448,
+        "file_name": "000000245448.jpg",
+        "annotation_ids": [
+          1223902,
+          184379,
+          152154
+        ]
+      },
+      {
+        "image_id": 16439,
+        "file_name": "000000016439.jpg",
+        "annotation_ids": [
+          1497036,
+          1101993
+        ]
+      },
+      {
+        "image_id": 175535,
+        "file_name": "000000175535.jpg",
+        "annotation_ids": [
+          1522520,
+          309916,
+          1898064
+        ]
+      },
+      {
+        "image_id": 128372,
+        "file_name": "000000128372.jpg",
+        "annotation_ids": [
+          1178136,
+          2176610,
+          1706431
+        ]
+      },
+      {
+        "image_id": 481159,
+        "file_name": "000000481159.jpg",
+        "annotation_ids": [
+          55682
+        ]
+      },
+      {
+        "image_id": 573008,
+        "file_name": "000000573008.jpg",
+        "annotation_ids": [
+          333963
+        ]
+      },
+      {
+        "image_id": 22371,
+        "file_name": "000000022371.jpg",
+        "annotation_ids": [
+          1649404,
+          495620,
+          1103352
+        ]
+      },
+      {
+        "image_id": 555050,
+        "file_name": "000000555050.jpg",
+        "annotation_ids": [
+          404809,
+          101248,
+          101212
+        ]
+      },
+      {
+        "image_id": 333956,
+        "file_name": "000000333956.jpg",
+        "annotation_ids": [
+          419184,
+          2063569
+        ]
+      },
+      {
+        "image_id": 374369,
+        "file_name": "000000374369.jpg",
+        "annotation_ids": [
+          613198,
+          519236
+        ]
+      },
+      {
+        "image_id": 404484,
+        "file_name": "000000404484.jpg",
+        "annotation_ids": [
+          1995194,
+          7981,
+          33612
+        ]
+      },
+      {
+        "image_id": 165518,
+        "file_name": "000000165518.jpg",
+        "annotation_ids": [
+          148103,
+          209396
+        ]
+      },
+      {
+        "image_id": 449190,
+        "file_name": "000000449190.jpg",
+        "annotation_ids": [
+          669853,
+          308824,
+          1564155
+        ]
+      },
+      {
+        "image_id": 563470,
+        "file_name": "000000563470.jpg",
+        "annotation_ids": [
+          1940700,
+          1932526,
+          1723564
+        ]
+      },
+      {
+        "image_id": 412240,
+        "file_name": "000000412240.jpg",
+        "annotation_ids": [
+          3218
+        ]
+      },
+      {
+        "image_id": 229849,
+        "file_name": "000000229849.jpg",
+        "annotation_ids": [
+          1316112,
+          1313406,
+          2018534
+        ]
+      },
+      {
+        "image_id": 142472,
+        "file_name": "000000142472.jpg",
+        "annotation_ids": [
+          217547,
+          2028983,
+          2052117
+        ]
+      },
+      {
+        "image_id": 458325,
+        "file_name": "000000458325.jpg",
+        "annotation_ids": [
+          1808052,
+          521296,
+          1773524
+        ]
+      },
+      {
+        "image_id": 526728,
+        "file_name": "000000526728.jpg",
+        "annotation_ids": [
+          1183208,
+          494874,
+          2038673
+        ]
+      },
+      {
+        "image_id": 407524,
+        "file_name": "000000407524.jpg",
+        "annotation_ids": [
+          1562595,
+          1058691,
+          1059381
+        ]
+      },
+      {
+        "image_id": 357060,
+        "file_name": "000000357060.jpg",
+        "annotation_ids": [
+          41999
+        ]
+      },
+      {
+        "image_id": 232684,
+        "file_name": "000000232684.jpg",
+        "annotation_ids": [
+          465509,
+          1099085
+        ]
+      },
+      {
+        "image_id": 126592,
+        "file_name": "000000126592.jpg",
+        "annotation_ids": [
+          269374,
+          1776770,
+          1344105
+        ]
+      },
+      {
+        "image_id": 349860,
+        "file_name": "000000349860.jpg",
+        "annotation_ids": [
+          1206737,
+          1711193,
+          639864
+        ]
+      },
+      {
+        "image_id": 16010,
+        "file_name": "000000016010.jpg",
+        "annotation_ids": [
+          278208,
+          1820374,
+          1820429
+        ]
+      },
+      {
+        "image_id": 187055,
+        "file_name": "000000187055.jpg",
+        "annotation_ids": [
+          300864,
+          479328,
+          483371
+        ]
+      },
+      {
+        "image_id": 303566,
+        "file_name": "000000303566.jpg",
+        "annotation_ids": [
+          1911784,
+          1552005,
+          1750215
+        ]
+      },
+      {
+        "image_id": 380203,
+        "file_name": "000000380203.jpg",
+        "annotation_ids": [
+          54194
+        ]
+      },
+      {
+        "image_id": 500423,
+        "file_name": "000000500423.jpg",
+        "annotation_ids": [
+          173490,
+          1210233
+        ]
+      },
+      {
+        "image_id": 243989,
+        "file_name": "000000243989.jpg",
+        "annotation_ids": [
+          1754815,
+          643016,
+          1202595
+        ]
+      },
+      {
+        "image_id": 537672,
+        "file_name": "000000537672.jpg",
+        "annotation_ids": [
+          376125,
+          331794
+        ]
+      },
+      {
+        "image_id": 455555,
+        "file_name": "000000455555.jpg",
+        "annotation_ids": [
+          474954,
+          560030,
+          640990
+        ]
+      },
+      {
+        "image_id": 424975,
+        "file_name": "000000424975.jpg",
+        "annotation_ids": [
+          498076,
+          1809492,
+          1344861
+        ]
+      },
+      {
+        "image_id": 59635,
+        "file_name": "000000059635.jpg",
+        "annotation_ids": [
+          2092073,
+          2092391,
+          1243378
+        ]
+      },
+      {
+        "image_id": 297353,
+        "file_name": "000000297353.jpg",
+        "annotation_ids": [
+          1483236,
+          1658587,
+          318827
+        ]
+      },
+      {
+        "image_id": 135890,
+        "file_name": "000000135890.jpg",
+        "annotation_ids": [
+          2029313,
+          2031409,
+          2033888
+        ]
+      },
+      {
+        "image_id": 176799,
+        "file_name": "000000176799.jpg",
+        "annotation_ids": [
+          561816,
+          639536,
+          556929
+        ]
+      },
+      {
+        "image_id": 569976,
+        "file_name": "000000569976.jpg",
+        "annotation_ids": [
+          1582191,
+          1188281,
+          437179
+        ]
+      },
+      {
+        "image_id": 154705,
+        "file_name": "000000154705.jpg",
+        "annotation_ids": [
+          1654090,
+          1117417,
+          1106532
+        ]
+      },
+      {
+        "image_id": 355325,
+        "file_name": "000000355325.jpg",
+        "annotation_ids": [
+          707073,
+          1496798,
+          420874
+        ]
+      },
+      {
+        "image_id": 484296,
+        "file_name": "000000484296.jpg",
+        "annotation_ids": [
+          589717,
+          589002
+        ]
+      },
+      {
+        "image_id": 215259,
+        "file_name": "000000215259.jpg",
+        "annotation_ids": [
+          1974976,
+          1972740,
+          113243
+        ]
+      },
+      {
+        "image_id": 508101,
+        "file_name": "000000508101.jpg",
+        "annotation_ids": [
+          2153761,
+          176906,
+          199649
+        ]
+      },
+      {
+        "image_id": 127517,
+        "file_name": "000000127517.jpg",
+        "annotation_ids": [
+          1481271,
+          1481475,
+          1481050
+        ]
+      },
+      {
+        "image_id": 414510,
+        "file_name": "000000414510.jpg",
+        "annotation_ids": [
+          147483,
+          2046219,
+          1172995
+        ]
+      },
+      {
+        "image_id": 246308,
+        "file_name": "000000246308.jpg",
+        "annotation_ids": [
+          1115126,
+          1580725,
+          1105510
+        ]
+      },
+      {
+        "image_id": 443969,
+        "file_name": "000000443969.jpg",
+        "annotation_ids": [
+          530352,
+          513946,
+          284804
+        ]
+      },
+      {
+        "image_id": 437239,
+        "file_name": "000000437239.jpg",
+        "annotation_ids": [
+          466585,
+          1171565,
+          605046
+        ]
+      },
+      {
+        "image_id": 73153,
+        "file_name": "000000073153.jpg",
+        "annotation_ids": [
+          328091,
+          484844
+        ]
+      },
+      {
+        "image_id": 312237,
+        "file_name": "000000312237.jpg",
+        "annotation_ids": [
+          1282898,
+          1318029,
+          1225911
+        ]
+      },
+      {
+        "image_id": 250766,
+        "file_name": "000000250766.jpg",
+        "annotation_ids": [
+          687378,
+          2218964,
+          695997
+        ]
+      },
+      {
+        "image_id": 489764,
+        "file_name": "000000489764.jpg",
+        "annotation_ids": [
+          1986780,
+          1651182,
+          1988807
+        ]
+      },
+      {
+        "image_id": 220584,
+        "file_name": "000000220584.jpg",
+        "annotation_ids": [
+          647517,
+          421841
+        ]
+      },
+      {
+        "image_id": 400815,
+        "file_name": "000000400815.jpg",
+        "annotation_ids": [
+          2172005,
+          474691,
+          1183187
+        ]
+      },
+      {
+        "image_id": 389684,
+        "file_name": "000000389684.jpg",
+        "annotation_ids": [
+          163956,
+          198467
+        ]
+      },
+      {
+        "image_id": 343315,
+        "file_name": "000000343315.jpg",
+        "annotation_ids": [
+          1199924
+        ]
+      },
+      {
+        "image_id": 581062,
+        "file_name": "000000581062.jpg",
+        "annotation_ids": [
+          469201,
+          638773
+        ]
+      },
+      {
+        "image_id": 362716,
+        "file_name": "000000362716.jpg",
+        "annotation_ids": [
+          445496,
+          305891,
+          656978
+        ]
+      },
+      {
+        "image_id": 89697,
+        "file_name": "000000089697.jpg",
+        "annotation_ids": [
+          574237,
+          476239,
+          450170
+        ]
+      },
+      {
+        "image_id": 466602,
+        "file_name": "000000466602.jpg",
+        "annotation_ids": [
+          2202860,
+          2163785,
+          610586
+        ]
+      },
+      {
+        "image_id": 167486,
+        "file_name": "000000167486.jpg",
+        "annotation_ids": [
+          2032025,
+          128454,
+          238780
+        ]
+      },
+      {
+        "image_id": 308430,
+        "file_name": "000000308430.jpg",
+        "annotation_ids": [
+          1919548,
+          1963546,
+          1648499
+        ]
+      },
+      {
+        "image_id": 374551,
+        "file_name": "000000374551.jpg",
+        "annotation_ids": [
+          42003
+        ]
+      },
+      {
+        "image_id": 151000,
+        "file_name": "000000151000.jpg",
+        "annotation_ids": [
+          1708970,
+          558032,
+          2137415
+        ]
+      },
+      {
+        "image_id": 131386,
+        "file_name": "000000131386.jpg",
+        "annotation_ids": [
+          159116,
+          161689,
+          161511
+        ]
+      },
+      {
+        "image_id": 29675,
+        "file_name": "000000029675.jpg",
+        "annotation_ids": [
+          1069835,
+          1068304,
+          414836
+        ]
+      },
+      {
+        "image_id": 550084,
+        "file_name": "000000550084.jpg",
+        "annotation_ids": [
+          398584,
+          2052213,
+          1369608
+        ]
+      }
+    ]
+  },
+  "sampling": {
+    "validation_images": 100,
+    "test_images": 400,
+    "max_instances_per_image": 3,
+    "min_mask_area": 16
+  }
+}

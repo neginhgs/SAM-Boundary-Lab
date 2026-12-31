@@ -1,0 +1,40 @@
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+
+# macOS and VS Code
+.DS_Store
+.vscode/
+
+# Dataset (keep reproducible split)
+data/*
+!data/.gitkeep
+!data/splits.json
+
+# Pretrained model weights
+weights/*
+!weights/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Large generated predictions
+results/**/predictions/
+
+# Compressed archives
+*.zip
+*.tar
+*.tar.gz
+
+# Temporary files
+*.tmp
+*.log

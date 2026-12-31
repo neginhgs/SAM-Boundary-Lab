@@ -1,0 +1,10 @@
+numpy==1.26.4
+scipy==1.13.1
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+matplotlib==3.9.2
+pycocotools==2.0.8
+PyYAML==6.0.2
+segment-anything==1.0
+torch==2.5.1
+torchvision==0.20.1
